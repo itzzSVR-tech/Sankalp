@@ -1,0 +1,19 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+sankalp = "B71ZT5zA7AnRzg2aX6jUeR9vja1g21XBiZAeJDztQMQW"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.devnet]
+sankalp = "B71ZT5zA7AnRzg2aX6jUeR9vja1g21XBiZAeJDztQMQW"
